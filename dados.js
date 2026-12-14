@@ -223,14 +223,12 @@ window.DADOS_SITE = {
       {
         imagem: "fotos/mercado-03.jpg",
         data: "Ontem",
-        titulo: "De boa",
-        legenda: "Rosto colado e tudo resolvido. Fechando de boa, com sorriso no rosto.",
+        titulo: "Nós dois lindos como sempre",
       },
       {
         imagem: "fotos/mercado-04.jpg",
         data: "Ontem",
-        titulo: "Fazendo pose",
-        legenda: "Você fazendo biquinho e eu fazendo cara séria. Clássico da gente.",
+        titulo: "Você admirando meu bíceps",
       },
       {
         imagem: "fotos/mercado-05.jpg",
