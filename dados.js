@@ -208,7 +208,7 @@ window.DADOS_SITE = {
     titulo: "Agarradinhos no chuveiro",
     intro: "Aperta o play e deixa tocar.",
     // Link normal da música no Spotify (aparece como player embaixo da animação)
-    spotifyUrl: "https://open.spotify.com/track/3HtCaD8SkNbjy3TrEcS4Km",
+    spotifyUrl: "https://open.spotify.com/track/5n0CTysih20NYdT2S0Wpe8",
   },
 
   fechamento: {
