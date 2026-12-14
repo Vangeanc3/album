@@ -245,9 +245,8 @@ window.DADOS_SITE = {
   retratos: {
     etiqueta: "03 • Só você",
     titulo: "Fotos tuas que eu gosto muito",
-    intro: "Eu gosto muito dessas fotos tuas. Quis deixar elas aqui também.",
+    intro: "Eu gosto muito dessas fotos tuas. Eu perdi as outras que eu tinha (sim, perdi KKKK), então essas foram as que eu consegui encontrar.",
     fotos: [
-      { imagem: "fotos/ela-01.jpg", legenda: "Na praia, de noite" },
       { imagem: "fotos/ela-02.jpg", legenda: "De rosa, linda demais" },
       { imagem: "fotos/ela-03.jpg", legenda: "Em preto e branco" },
     ],
