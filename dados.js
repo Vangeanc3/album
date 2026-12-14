@@ -258,9 +258,12 @@ window.DADOS_SITE = {
     legenda:
       "Fiz essa animação da gente dançando agarradinho no banheiro, do jeito que eu lembro. Acho que era essa a música que tava tocando. Se não era essa, era uma bem parecida.",
     // Link normal da música no Spotify (aparece como player embaixo da animação)
+    // Player do YouTube (toca a música inteira, desde o começo, sem precisar de conta)
+    youtubeId: "AcDYTcTXtI8",
     spotifyUrl: "https://open.spotify.com/track/5n0CTysih20NYdT2S0Wpe8",
     // Segunda música, embaixo da primeira
     musicaExtra: {
+      youtubeId: "5COwRYGAavg",
       spotifyUrl: "https://open.spotify.com/track/24bOiXGnWfwged0gg0LemU",
       titulo: "Onde Anda Você, Toquinho e Vinicius de Moraes",
       legenda:

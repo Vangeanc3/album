@@ -1259,3 +1259,8 @@ html.aviso-aberto .topbar {
 #danca-musica-extra {
   margin-top: 36px;
 }
+
+.danca-musica iframe.musica-youtube {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}

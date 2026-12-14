@@ -278,13 +278,32 @@
     setText("danca-intro", cfg.intro);
     setText("danca-legenda", cfg.legenda || "");
 
-    embedSpotify("danca-musica", cfg.spotifyUrl, "Trouble, Cage The Elephant");
+    embedMusica("danca-musica", cfg, "Trouble, Cage The Elephant");
 
     const extra = cfg.musicaExtra;
     if (extra) {
-      embedSpotify("danca-musica-extra", extra.spotifyUrl, extra.titulo || "Música");
+      embedMusica("danca-musica-extra", extra, extra.titulo || "Música");
       setText("danca-legenda-extra", extra.legenda || "");
     }
+  }
+
+  function embedMusica(slotId, cfg, titulo) {
+    if (cfg.youtubeId && /^[\w-]{6,20}$/.test(cfg.youtubeId)) {
+      const slot = document.getElementById(slotId);
+      if (!slot) return;
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${cfg.youtubeId}?rel=0&playsinline=1`;
+      iframe.allow =
+        "autoplay; encrypted-media; fullscreen; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.loading = "lazy";
+      iframe.title = titulo;
+      iframe.className = "musica-youtube";
+      slot.appendChild(iframe);
+      return;
+    }
+    embedSpotify(slotId, cfg.spotifyUrl, titulo);
   }
 
   function embedSpotify(slotId, url, titulo) {
