@@ -264,7 +264,7 @@ window.DADOS_SITE = {
       spotifyUrl: "https://open.spotify.com/track/24bOiXGnWfwged0gg0LemU",
       titulo: "Onde Anda Você, Toquinho e Vinicius de Moraes",
       legenda:
-        "E essa aqui é outra que eu gosto muito. Lembro demais dela e ela é muito da gente.",
+        "Essa é outra que eu gosto muito. Lembro muito de você. Lembro muito da gente, na verdade.",
     },
   },
 
