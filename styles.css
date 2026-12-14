@@ -1224,3 +1224,34 @@ html.aviso-aberto body {
   font-size: 1.1rem;
   color: var(--text-muted);
 }
+
+/* Celular: barra superior sem quebrar e escondida enquanto o aviso está aberto */
+html.aviso-aberto .topbar {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.topbar-step {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.step-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.step-dots,
+.music-pill {
+  flex-shrink: 0;
+}
+
+@media (max-width: 360px) {
+  .topbar-inner {
+    padding: 10px 14px;
+  }
+  .step-dots {
+    gap: 6px;
+  }
+}

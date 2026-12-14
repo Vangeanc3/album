@@ -651,6 +651,7 @@
      INICIALIZAÇÃO
      ======================================================================== */
 
+  setupAviso();
   aplicarTemaEMeta();
   renderCapa();
   renderTimeline();
@@ -658,7 +659,6 @@
   renderRetratos();
   renderDanca();
   renderFechamento();
-  setupAviso();
   setupMusica();
   setupNavegacaoERevelacao();
   setupLightbox();
