@@ -266,7 +266,7 @@ window.DADOS_SITE = {
   aviso: {
     titulo: "Antes de entrar",
     texto:
-      "Eu removi o monitoramento do site. Pode ver tranquila, no teu tempo, e mostrar pra tua mãe se quiser. Só não vai chorar na seção 4, hein? KKKK",
+      "Eu removi o monitoramento do site. Pode ver tranquila, no teu tempo, e mostrar pra tua mãe se quiser. Só não vai chorar no final, hein? KKKK",
     textoBotao: "Entrar",
   },
 
