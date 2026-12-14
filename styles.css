@@ -1192,3 +1192,35 @@ html.aviso-aberto body {
   color: var(--text-muted);
   text-align: center;
 }
+
+/* ==========================================================================
+   RETRATOS DELA
+   ========================================================================== */
+
+.retratos-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.retrato {
+  margin: 0;
+}
+
+.retrato img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.retrato figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}

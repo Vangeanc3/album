@@ -194,17 +194,73 @@ window.DADOS_SITE = {
       },
       {
         imagem: "fotos/foto-17.jpg",
-        data: "Último registro",
-        titulo: "A nossa última foto juntos",
+        data: "Antes da pausa",
+        titulo: "Do nosso jeitinho",
         legenda:
           "Alguns dias antes de a gente se separar, bem no nosso jeitinho leve e sem filtro nenhum.",
+      },
+      {
+        imagem: "fotos/casa-01.jpg",
+        data: "Aqui em casa",
+        titulo: "Quando você veio aqui em casa",
+        legenda:
+          "Você veio aqui pra gente tentar se resolver. Não deu, mas foi bom demais ter você aqui de novo.",
+      },
+      {
+        imagem: "fotos/casa-02.jpg",
+        data: "Aqui em casa",
+        titulo: "Carinho do mesmo jeito",
+        legenda:
+          "Mesmo sem a gente se acertar naquele dia, ficou o carinho e foi um momento leve.",
+      },
+      {
+        imagem: "fotos/mercado-01.jpg",
+        data: "Ontem",
+        titulo: "Nossa última conversa, no mercado",
+        legenda:
+          "Ontem a gente foi no mercado e teve nossa última conversa. A gente tava brigado, se acertou e ficou tudo de boa.",
+      },
+      {
+        imagem: "fotos/mercado-02.jpg",
+        data: "Ontem",
+        titulo: "Rindo de olho fechado",
+        legenda: "Agarradinhos e rindo à toa, do jeito que a gente sempre foi.",
+      },
+      {
+        imagem: "fotos/mercado-03.jpg",
+        data: "Ontem",
+        titulo: "De boa",
+        legenda: "Rosto colado e tudo resolvido. Fechando de boa, com sorriso no rosto.",
+      },
+      {
+        imagem: "fotos/mercado-04.jpg",
+        data: "Ontem",
+        titulo: "Fazendo pose",
+        legenda: "Você fazendo biquinho e eu fazendo cara séria. Clássico da gente.",
+      },
+      {
+        imagem: "fotos/mercado-05.jpg",
+        data: "Ontem",
+        titulo: "A última foto",
+        legenda: "A nossa última foto juntos. Leve, tranquila e do nosso jeito.",
       },
     ],
     textoBotao: "Uma lembrança nossa",
   },
 
+  retratos: {
+    etiqueta: "03 • Só você",
+    titulo: "Fotos tuas que eu gosto muito",
+    intro: "Eu gosto muito dessas fotos tuas. Quis deixar elas aqui também.",
+    fotos: [
+      { imagem: "fotos/ela-01.jpg", legenda: "Na praia, de noite" },
+      { imagem: "fotos/ela-02.jpg", legenda: "De rosa, linda demais" },
+      { imagem: "fotos/ela-03.jpg", legenda: "Em preto e branco" },
+    ],
+  },
+
   danca: {
-    etiqueta: "03 • Nossa dança",
+    etiqueta: "04 • Nossa dança",
     titulo: "Agarradinhos no chuveiro",
     intro: "Aperta o play e deixa tocar.",
     // Texto que aparece embaixo da música

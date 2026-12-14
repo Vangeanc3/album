@@ -243,6 +243,33 @@
     });
   }
 
+  function renderRetratos() {
+    const cfg = dados.retratos;
+    if (!cfg) return;
+    setText("retratos-etiqueta", cfg.etiqueta);
+    setText("retratos-titulo", cfg.titulo);
+    setText("retratos-intro", cfg.intro);
+
+    const grid = document.getElementById("retratos-grid");
+    if (!grid) return;
+    grid.innerHTML = "";
+    (cfg.fotos || []).forEach((foto) => {
+      const fig = document.createElement("figure");
+      fig.className = "retrato";
+      const img = document.createElement("img");
+      img.src = foto.imagem;
+      img.alt = interpolar(foto.legenda || "Foto dela");
+      img.loading = "lazy";
+      fig.appendChild(img);
+      if (foto.legenda) {
+        const cap = document.createElement("figcaption");
+        cap.textContent = interpolar(foto.legenda);
+        fig.appendChild(cap);
+      }
+      grid.appendChild(fig);
+    });
+  }
+
   function renderDanca() {
     const cfg = dados.danca;
     if (!cfg) return;
@@ -628,6 +655,7 @@
   renderCapa();
   renderTimeline();
   renderGaleria();
+  renderRetratos();
   renderDanca();
   renderFechamento();
   setupAviso();

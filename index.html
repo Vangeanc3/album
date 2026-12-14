@@ -70,7 +70,7 @@
         <div class="topbar-step" id="topbar-step">
           <span class="step-index" id="step-index">01</span>
           <span class="step-sep">/</span>
-          <span class="step-total">04</span>
+          <span class="step-total">05</span>
           <span class="step-label" id="step-label">Início</span>
         </div>
 
@@ -92,6 +92,12 @@
             class="step-dot"
             data-target="#capitulo-2"
             aria-label="Ir para fotos"
+          ></button>
+          <button
+            type="button"
+            class="step-dot"
+            data-target="#capitulo-retratos"
+            aria-label="Ir para as fotos dela"
           ></button>
           <button
             type="button"
@@ -231,9 +237,50 @@
             <button
               type="button"
               class="btn-next"
-              data-next="#capitulo-3"
+              data-next="#capitulo-retratos"
             >
               <span id="galeria-btn-texto"></span>
+              <svg
+                class="btn-arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAPÍTULO: RETRATOS DELA -->
+      <section
+        id="capitulo-retratos"
+        class="capitulo capitulo-retratos"
+        data-step="3"
+        data-label="Só você"
+      >
+        <div class="capitulo-inner">
+          <header class="section-header reveal-item">
+            <span class="eyebrow" id="retratos-etiqueta"></span>
+            <h2 class="section-titulo" id="retratos-titulo"></h2>
+            <p class="section-intro" id="retratos-intro"></p>
+          </header>
+
+          <div class="retratos-grid reveal-item" id="retratos-grid"></div>
+
+          <div class="section-footer reveal-item">
+            <button
+              type="button"
+              class="btn-next"
+              data-next="#capitulo-3"
+            >
+              <span id="retratos-btn-texto">Uma lembrança nossa</span>
               <svg
                 class="btn-arrow"
                 viewBox="0 0 24 24"
@@ -256,7 +303,7 @@
       <section
         id="capitulo-3"
         class="capitulo capitulo-danca"
-        data-step="3"
+        data-step="4"
         data-label="Nossa dança"
       >
         <div class="capitulo-inner">
