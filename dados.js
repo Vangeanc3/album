@@ -214,17 +214,11 @@ window.DADOS_SITE = {
           "Mesmo sem a gente se acertar naquele dia, ficou o carinho e foi um momento leve.",
       },
       {
-        imagem: "fotos/mercado-01.jpg",
+        imagem: "fotos/mercado-02.jpg",
         data: "Ontem",
         titulo: "Nossa última conversa, no mercado",
         legenda:
           "Ontem a gente foi no mercado e teve nossa última conversa. A gente tava brigado, se acertou e ficou tudo de boa.",
-      },
-      {
-        imagem: "fotos/mercado-02.jpg",
-        data: "Ontem",
-        titulo: "Rindo de olho fechado",
-        legenda: "Agarradinhos e rindo à toa, do jeito que a gente sempre foi.",
       },
       {
         imagem: "fotos/mercado-03.jpg",
