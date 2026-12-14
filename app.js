@@ -308,7 +308,7 @@
 
     const entrar = document.getElementById("aviso-entrar");
     if (entrar) {
-      entrar.focus();
+      entrar.focus({ preventScroll: true });
       entrar.addEventListener("click", () => {
         aviso.classList.add("is-closing");
         document.documentElement.classList.remove("aviso-aberto");
