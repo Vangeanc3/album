@@ -9,12 +9,12 @@ Tudo o que aparece no site é controlado por um único arquivo: **`dados.js`**. 
 Abra o arquivo **`dados.js`** e edite os textos entre aspas (`"..."`):
 
 - **`nomeDela`**: coloque o nome ou apelido carinhoso dela.
-- **`seuNome`**: coloque o seu nome para assinar a carta.
+- **`seuNome`**: coloque o seu nome.
 - **`tema`**:
   - `"noite"` — fundo escuro acolhedor (padrão).
   - `"papel"` — fundo claro creme/papel quente.
 - **`linhaDoTempo.itens`**: adicione, remova ou edite momentos marcantes de vocês.
-- **`carta.paragrafos`**: escreva sua carta parágrafo por parágrafo (cada linha entre aspas vira um parágrafo).
+- **`fechamento.texto`**: o recado curto que fecha o site, logo depois das fotos.
 
 ---
 

@@ -6,18 +6,18 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
-    <title>Para você, quando tiver um minutinho</title>
+    <title>Nosso álbum</title>
     <meta
       name="description"
-      content="Só um espaço para guardar com carinho o que a gente construiu até aqui. Sem pressa e no teu tempo."
+      content="Um álbum do que a gente viveu, guardado com carinho."
     />
 
     <!-- Preview discreto e elegante para WhatsApp / redes -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Para você, quando tiver um minutinho" />
+    <meta property="og:title" content="Nosso álbum" />
     <meta
       property="og:description"
-      content="Só um espaço para guardar com carinho o que a gente construiu até aqui. Sem pressa e no teu tempo."
+      content="Um álbum do que a gente viveu, guardado com carinho."
     />
     <meta name="theme-color" content="#120E0D" />
 
@@ -88,7 +88,7 @@
             type="button"
             class="step-dot"
             data-target="#capitulo-3"
-            aria-label="Ir para a carta"
+            aria-label="Ir para a nossa dança"
           ></button>
         </nav>
 
@@ -224,7 +224,7 @@
               class="btn-next"
               data-next="#capitulo-3"
             >
-              <span id="galeria-btn-texto">Ler o que escrevi</span>
+              <span id="galeria-btn-texto"></span>
               <svg
                 class="btn-arrow"
                 viewBox="0 0 24 24"
@@ -243,27 +243,34 @@
         </div>
       </section>
 
-      <!-- CAPÍTULO 3: CARTA -->
+      <!-- CAPÍTULO 3: NOSSA DANÇA -->
       <section
         id="capitulo-3"
-        class="capitulo capitulo-carta"
+        class="capitulo capitulo-danca"
         data-step="3"
-        data-label="Carta"
+        data-label="Nossa dança"
       >
         <div class="capitulo-inner">
           <header class="section-header reveal-item">
-            <span class="eyebrow" id="carta-etiqueta"></span>
-            <h2 class="section-titulo" id="carta-titulo"></h2>
+            <span class="eyebrow" id="danca-etiqueta"></span>
+            <h2 class="section-titulo" id="danca-titulo"></h2>
+            <p class="section-intro" id="danca-intro"></p>
           </header>
 
-          <article class="letter-card reveal-item" aria-label="Carta pessoal">
+          <figure class="danca-card reveal-item">
+            <img
+              class="danca-anim"
+              src="danca.svg"
+              alt="Um casal de cabelo cacheado dançando agarradinho no chuveiro"
+            />
+          </figure>
+
+          <div class="danca-musica reveal-item" id="danca-musica"></div>
+
+          <div class="closing-note reveal-item">
             <div class="letter-ornament" aria-hidden="true">✦</div>
-            <div class="letter-body" id="carta-paragrafos"></div>
-            <footer class="letter-signature">
-              <p class="letter-farewell" id="carta-despedida"></p>
-              <p class="letter-author" id="carta-autor"></p>
-            </footer>
-          </article>
+            <p id="fechamento-texto"></p>
+          </div>
 
           <footer class="page-footer reveal-item">
             <p class="footer-note" id="rodape-texto"></p>

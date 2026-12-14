@@ -12,7 +12,7 @@ window.DADOS_SITE = {
     // Nome ou apelido carinhoso dela (aparece na capa e nos textos com {nomeDela})
     nomeDela: "Flavia",
 
-    // Seu nome para assinar a carta no final
+    // Seu nome (aparece nos textos com {seuNome})
     seuNome: "Ismael",
 
     // Escolha o clima visual do site:
@@ -21,14 +21,14 @@ window.DADOS_SITE = {
     tema: "noite",
 
     // Título que aparece na aba do navegador e no preview do link
-    tituloAba: "Para você, quando tiver um minutinho",
+    tituloAba: "Nosso álbum",
   },
 
   capa: {
-    etiqueta: "feito com amor",
+    etiqueta: "um capítulo bonito",
     titulo: "Oi, {nomeDela}.",
     subtitulo:
-      "Só um espaço para guardar com carinho o que a gente construiu até aqui. Fiz isso sem esperar resposta e sem querer pressionar o seu tempo. É só uma lembrança boa que quis deixar guardada com você, sem peso nenhum. Não precisa responder nada nem ter pressa, fiz apenas porque você merece coisas bonitas, no teu tempo.",
+      "Um álbum do que a gente viveu, guardado com carinho. Terminou de boa e fica aqui como lembrança boa.",
     textoBotao: "Começar",
     // Foto de fundo da capa (ex: "fotos/foto-01.jpg", "fotos/foto-07.jpg" ou "" para deixar sem foto)
     imagemFundo: "fotos/foto-01.jpg",
@@ -200,23 +200,23 @@ window.DADOS_SITE = {
           "Alguns dias antes de a gente se separar, bem no nosso jeitinho leve e sem filtro nenhum.",
       },
     ],
-    textoBotao: "Ler o que escrevi",
+    textoBotao: "Uma lembrança nossa",
   },
 
-  carta: {
-    etiqueta: "03 • De coração aberto",
-    titulo: "O que ficou guardado em mim",
-    paragrafos: [
-      "Eu pensei bastante antes de te mandar isso, porque a última coisa que eu quero é invadir o seu espaço ou parecer que estou cobrando alguma coisa de você.",
-      "Esse tempo afastado me fez olhar para nós dois com muito mais calma. Consegui enxergar coisas em mim que eu precisava amadurecer, e também percebi com ainda mais clareza o quanto o que a gente viveu foi real e bonito.",
-      "Sinto falta das coisas simples com você, de te contar uma besteira do meu dia, de rir junto de algo bobo e da paz que era estar do seu lado sem precisar fingir nada.",
-      "Não fiz essa página para apagar o passado nem para te apressar a decidir qualquer coisa. Eu respeito de verdade o seu tempo, o seu momento e tudo o que você sentir.",
-      "Quis apenas deixar guardado aqui, de um jeito bonito, o quanto você e tudo o que vivemos ainda importam para mim. Desejo de coração que você esteja bem e sorrindo leve. E se algum dia der vontade de conversar de novo e viver novos momentos juntos, eu vou estar aqui.",
-    ],
-    despedida: "Com carinho e respeito,",
+  danca: {
+    etiqueta: "03 • Nossa dança",
+    titulo: "Agarradinhos no chuveiro",
+    intro: "Aperta o play e deixa tocar.",
+    // Link normal da música no Spotify (aparece como player embaixo da animação)
+    spotifyUrl: "https://open.spotify.com/track/3HtCaD8SkNbjy3TrEcS4Km",
+  },
+
+  fechamento: {
+    texto:
+      "Foi bom de verdade. Fica aqui guardado como um capítulo bonito, inteiro e bem terminado. Cada um segue o seu caminho, livre e leve. E se a vida fizer a gente se encontrar de novo um dia, a gente se encontra.",
   },
 
   rodape: {
-    texto: "Feito especialmente para {nomeDela} • sem pressa",
+    texto: "{nomeDela} e {seuNome} • um capítulo bonito",
   },
 };

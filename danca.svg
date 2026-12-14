@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-label="Um casal de cabelo cacheado dançando agarradinho no chuveiro">
+  <style>
+    .agua { stroke: #BFE3F2; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 10 18; animation: cair 0.7s linear infinite; opacity: .8; }
+    .agua.b { animation-delay: -.35s; }
+    @keyframes cair { to { stroke-dashoffset: -28; } }
+
+    .bolha { fill: #ffffff; fill-opacity: .35; stroke: #ffffff; stroke-opacity: .8; stroke-width: 1; animation: subir 5s ease-in infinite; transform-box: fill-box; }
+    .bolha:nth-of-type(2) { animation-delay: -1s; animation-duration: 6s; }
+    .bolha:nth-of-type(3) { animation-delay: -2.2s; }
+    .bolha:nth-of-type(4) { animation-delay: -3.1s; animation-duration: 4.5s; }
+    .bolha:nth-of-type(5) { animation-delay: -4s; animation-duration: 6.5s; }
+    .bolha:nth-of-type(6) { animation-delay: -.5s; animation-duration: 5.5s; }
+    .bolha:nth-of-type(7) { animation-delay: -2.7s; animation-duration: 7s; }
+    @keyframes subir {
+      0% { transform: translate(0, 0) scale(.6); opacity: 0; }
+      15% { opacity: 1; }
+      50% { transform: translate(8px, -110px) scale(1); }
+      100% { transform: translate(-6px, -220px) scale(1.15); opacity: 0; }
+    }
+
+    .casal { transform-box: view-box; transform-origin: 0 0; animation: balanco 3.2s ease-in-out infinite; }
+    @keyframes balanco {
+      0%, 100% { transform: translateX(-5px) rotate(-4deg); }
+      50% { transform: translateX(5px) rotate(4deg); }
+    }
+
+    .cabelo { transform-box: fill-box; transform-origin: 50% 80%; animation: pular 1.6s ease-in-out infinite alternate; }
+    @keyframes pular { to { transform: scale(1.03, .97); } }
+
+    .nota { fill: #F2C6B4; animation: flutuar 4.5s ease-in-out infinite; transform-box: fill-box; opacity: 0; }
+    .nota.n2 { animation-delay: -1.5s; }
+    .nota.n3 { animation-delay: -3s; }
+    @keyframes flutuar {
+      0% { transform: translate(0, 0) rotate(-10deg); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translate(14px, -50px) rotate(12deg); opacity: 0; }
+    }
+
+    .vapor { fill: #ffffff; opacity: .12; animation: vapor 6s ease-in-out infinite alternate; }
+    @keyframes vapor { to { transform: translateX(14px); opacity: .22; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .nota { opacity: 1; } }
+  </style>
+
+  <defs>
+    <pattern id="azulejo" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect width="30" height="30" fill="#2B3A44"/>
+      <rect x="1" y="1" width="28" height="28" rx="2" fill="#33454F"/>
+    </pattern>
+    <linearGradient id="luz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE9D6" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#FFE9D6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Banheiro -->
+  <rect width="360" height="300" rx="22" fill="url(#azulejo)"/>
+  <rect y="250" width="360" height="50" fill="#1E282E"/>
+  <rect y="248" width="360" height="4" fill="#3E525D"/>
+  <polygon points="150,48 210,48 300,250 60,250" fill="url(#luz)"/>
+
+  <!-- Chuveiro -->
+  <rect x="176" y="0" width="8" height="34" rx="3" fill="#9AA7AE"/>
+  <path d="M158 34 h44 a6 6 0 0 1 6 6 v4 h-56 v-4 a6 6 0 0 1 6 -6z" fill="#B9C4CA"/>
+
+  <!-- Água -->
+  <g>
+    <line class="agua" x1="156" y1="48" x2="110" y2="250"/>
+    <line class="agua b" x1="164" y1="48" x2="138" y2="250"/>
+    <line class="agua" x1="172" y1="48" x2="164" y2="250"/>
+    <line class="agua b" x1="180" y1="48" x2="180" y2="250"/>
+    <line class="agua" x1="188" y1="48" x2="196" y2="250"/>
+    <line class="agua b" x1="196" y1="48" x2="222" y2="250"/>
+    <line class="agua" x1="204" y1="48" x2="250" y2="250"/>
+  </g>
+
+  <!-- Vapor -->
+  <ellipse class="vapor" cx="70" cy="90" rx="60" ry="22"/>
+  <ellipse class="vapor" cx="290" cy="70" rx="70" ry="24"/>
+
+  <!-- Casal dançando agarradinho -->
+  <g transform="translate(180 250)">
+    <g class="casal">
+      <!-- Ele: corpo -->
+      <rect x="2" y="-48" width="10" height="48" rx="5" fill="#8C5A3E"/>
+      <rect x="17" y="-48" width="10" height="48" rx="5" fill="#8C5A3E"/>
+      <rect x="-4" y="-106" width="36" height="62" rx="15" fill="#8C5A3E"/>
+      <path d="M-4 -60 h36 v18 h-15 l-3 -8 l-3 8 h-15z" fill="#4E8FB8"/>
+      <!-- braço dele no ombro do outro lado -->
+      <rect x="26" y="-104" width="9" height="34" rx="4.5" fill="#7E5036" transform="rotate(-8 30 -104)"/>
+
+      <!-- Ela: corpo -->
+      <rect x="-26" y="-44" width="9" height="44" rx="4.5" fill="#B9785A"/>
+      <rect x="-12" y="-44" width="9" height="44" rx="4.5" fill="#B9785A"/>
+      <rect x="-30" y="-98" width="32" height="56" rx="14" fill="#B9785A"/>
+      <path d="M-29 -90 q15 6 30 0 v40 q-15 8 -30 0z" fill="#E8826E"/>
+
+      <!-- braço dela em volta do pescoço dele -->
+      <rect x="-4" y="-100" width="36" height="8" rx="4" fill="#B9785A" transform="rotate(-28 -2 -96)"/>
+
+      <!-- cabeça dele, inclinada pra ela -->
+      <g transform="rotate(-12 16 -124)">
+        <circle cx="16" cy="-124" r="17" fill="#8C5A3E"/>
+        <g class="cabelo" fill="#24160F">
+          <circle cx="3" cy="-136" r="7"/><circle cx="13" cy="-142" r="7.5"/><circle cx="25" cy="-141" r="7"/>
+          <circle cx="33" cy="-132" r="6.5"/><circle cx="-2" cy="-126" r="5.5"/><circle cx="34" cy="-123" r="5"/>
+          <circle cx="19" cy="-146" r="5"/>
+        </g>
+        <path d="M8 -125 q3 2 6 0 M19 -125 q3 2 6 0" stroke="#24160F" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <path d="M11 -116 q5 5 10 0" stroke="#24160F" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      </g>
+
+      <!-- cabeça dela, encostada no ombro dele -->
+      <g transform="rotate(14 -10 -114)">
+        <circle cx="-10" cy="-114" r="16" fill="#B9785A"/>
+        <g class="cabelo" fill="#3A2419" style="animation-delay:-.4s">
+          <circle cx="-24" cy="-124" r="8"/><circle cx="-14" cy="-131" r="8"/><circle cx="-2" cy="-130" r="8"/>
+          <circle cx="7" cy="-121" r="7"/><circle cx="-30" cy="-113" r="7"/><circle cx="-32" cy="-101" r="7"/>
+          <circle cx="-30" cy="-89" r="6"/><circle cx="-36" cy="-106" r="5"/><circle cx="-10" cy="-135" r="6"/>
+        </g>
+        <path d="M-18 -114 q3 2 6 0 M-7 -114 q3 2 6 0" stroke="#3A2419" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <path d="M-14 -107 q4 4 8 0" stroke="#3A2419" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <circle cx="-20" cy="-109" r="2.6" fill="#E8826E" opacity=".5"/><circle cx="0" cy="-109" r="2.6" fill="#E8826E" opacity=".5"/>
+      </g>
+
+      <!-- braço dele abraçando a cintura dela -->
+      <rect x="-34" y="-76" width="40" height="9" rx="4.5" fill="#8C5A3E" transform="rotate(6 4 -72)"/>
+    </g>
+  </g>
+
+  <!-- Bolhas -->
+  <g>
+    <circle class="bolha" cx="90" cy="250" r="7"/>
+    <circle class="bolha" cx="120" cy="252" r="4"/>
+    <circle class="bolha" cx="250" cy="250" r="6"/>
+    <circle class="bolha" cx="280" cy="252" r="9"/>
+    <circle class="bolha" cx="182" cy="250" r="5"/>
+    <circle class="bolha" cx="60" cy="252" r="5"/>
+    <circle class="bolha" cx="310" cy="250" r="4"/>
+  </g>
+
+  <!-- Notas musicais -->
+  <path class="nota" d="M92 120 v-18 l12 -3 v16 a4 4 0 1 1 -2 -3 v-9 l-8 2 v13 a4 4 0 1 1 -2 2z"/>
+  <path class="nota n2" d="M268 108 v-16 a4 4 0 1 0 2 3 v-10 l8 4 v-3 l-10 -5z"/>
+  <path class="nota n3" d="M232 96 c-4 -6 -12 -2 -8 5 l8 8 l8 -8 c4 -7 -4 -11 -8 -5z"/>
+  <path class="nota" style="animation-delay:-2.2s" d="M140 100 c-3 -5 -10 -2 -7 4 l7 7 l7 -7 c3 -6 -4 -9 -7 -4z"/>
+</svg>

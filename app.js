@@ -243,22 +243,31 @@
     });
   }
 
-  function renderCarta() {
-    setText("carta-etiqueta", dados.carta.etiqueta);
-    setText("carta-titulo", dados.carta.titulo);
-    setText("carta-despedida", dados.carta.despedida);
-    setText("carta-autor", dados.geral?.seuNome || "");
+  function renderDanca() {
+    const cfg = dados.danca;
+    if (!cfg) return;
+    setText("danca-etiqueta", cfg.etiqueta);
+    setText("danca-titulo", cfg.titulo);
+    setText("danca-intro", cfg.intro);
+
+    const slot = document.getElementById("danca-musica");
+    const match = (cfg.spotifyUrl || "").match(
+      /open\.spotify\.com\/(?:intl-[a-z-]+\/)?(track|album|playlist)\/([a-zA-Z0-9]+)/
+    );
+    if (slot && match) {
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://open.spotify.com/embed/${match[1]}/${match[2]}?utm_source=generator&theme=0`;
+      iframe.allow =
+        "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+      iframe.loading = "lazy";
+      iframe.title = "Glass House, Kaleo";
+      slot.appendChild(iframe);
+    }
+  }
+
+  function renderFechamento() {
+    setText("fechamento-texto", dados.fechamento?.texto || "");
     setText("rodape-texto", dados.rodape?.texto || "");
-
-    const container = document.getElementById("carta-paragrafos");
-    if (!container) return;
-    container.innerHTML = "";
-
-    (dados.carta.paragrafos || []).forEach((texto) => {
-      const p = document.createElement("p");
-      p.textContent = interpolar(texto);
-      container.appendChild(p);
-    });
   }
 
   /* ========================================================================
@@ -594,7 +603,8 @@
   renderCapa();
   renderTimeline();
   renderGaleria();
-  renderCarta();
+  renderDanca();
+  renderFechamento();
   setupMusica();
   setupNavegacaoERevelacao();
   setupLightbox();
