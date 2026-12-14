@@ -249,6 +249,7 @@
     setText("danca-etiqueta", cfg.etiqueta);
     setText("danca-titulo", cfg.titulo);
     setText("danca-intro", cfg.intro);
+    setText("danca-legenda", cfg.legenda || "");
 
     const slot = document.getElementById("danca-musica");
     const match = (cfg.spotifyUrl || "").match(
@@ -262,6 +263,30 @@
       iframe.loading = "lazy";
       iframe.title = "Trouble, Cage The Elephant";
       slot.appendChild(iframe);
+    }
+  }
+
+  function setupAviso() {
+    const aviso = document.getElementById("aviso");
+    const cfg = dados.aviso;
+    if (!aviso) return;
+    if (!cfg) {
+      aviso.remove();
+      return;
+    }
+    setText("aviso-titulo", cfg.titulo);
+    setText("aviso-texto", cfg.texto);
+    setText("aviso-botao", cfg.textoBotao || "Entrar");
+    document.documentElement.classList.add("aviso-aberto");
+
+    const entrar = document.getElementById("aviso-entrar");
+    if (entrar) {
+      entrar.focus();
+      entrar.addEventListener("click", () => {
+        aviso.classList.add("is-closing");
+        document.documentElement.classList.remove("aviso-aberto");
+        setTimeout(() => aviso.remove(), 400);
+      });
     }
   }
 
@@ -605,6 +630,7 @@
   renderGaleria();
   renderDanca();
   renderFechamento();
+  setupAviso();
   setupMusica();
   setupNavegacaoERevelacao();
   setupLightbox();

@@ -207,8 +207,18 @@ window.DADOS_SITE = {
     etiqueta: "03 • Nossa dança",
     titulo: "Agarradinhos no chuveiro",
     intro: "Aperta o play e deixa tocar.",
+    // Texto que aparece embaixo da música
+    legenda:
+      "Fiz essa animação da gente dançando agarradinho no banheiro, do jeito que eu lembro. Acho que era essa a música que tava tocando. Se não era essa, era uma bem parecida.",
     // Link normal da música no Spotify (aparece como player embaixo da animação)
     spotifyUrl: "https://open.spotify.com/track/5n0CTysih20NYdT2S0Wpe8",
+  },
+
+  aviso: {
+    titulo: "Antes de entrar",
+    texto:
+      "Eu removi o monitoramento do site. Pode ver tranquila, no teu tempo, e mostrar pra tua mãe se quiser.",
+    textoBotao: "Entrar",
   },
 
   fechamento: {
