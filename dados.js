@@ -247,8 +247,8 @@ window.DADOS_SITE = {
     titulo: "Fotos tuas que eu gosto muito",
     intro: "Eu gosto muito dessas fotos tuas. Eu perdi as outras que eu tinha (sim, perdi KKKK), então essas foram as que eu consegui encontrar.",
     fotos: [
-      { imagem: "fotos/ela-02.jpg", legenda: "De rosa, linda demais" },
-      { imagem: "fotos/ela-03.jpg", legenda: "Em preto e branco" },
+      { imagem: "fotos/ela-02.jpg", legenda: "Esse sorriso e esse rosto que me enfeitiçaram" },
+      { imagem: "fotos/ela-03.jpg", legenda: "Muito linda nessa foto. Perfeita." },
     ],
   },
 
