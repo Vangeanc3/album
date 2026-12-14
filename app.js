@@ -278,19 +278,28 @@
     setText("danca-intro", cfg.intro);
     setText("danca-legenda", cfg.legenda || "");
 
-    const slot = document.getElementById("danca-musica");
-    const match = (cfg.spotifyUrl || "").match(
+    embedSpotify("danca-musica", cfg.spotifyUrl, "Trouble, Cage The Elephant");
+
+    const extra = cfg.musicaExtra;
+    if (extra) {
+      embedSpotify("danca-musica-extra", extra.spotifyUrl, extra.titulo || "Música");
+      setText("danca-legenda-extra", extra.legenda || "");
+    }
+  }
+
+  function embedSpotify(slotId, url, titulo) {
+    const slot = document.getElementById(slotId);
+    const match = (url || "").match(
       /open\.spotify\.com\/(?:intl-[a-z-]+\/)?(track|album|playlist)\/([a-zA-Z0-9]+)/
     );
-    if (slot && match) {
-      const iframe = document.createElement("iframe");
-      iframe.src = `https://open.spotify.com/embed/${match[1]}/${match[2]}?utm_source=generator&theme=0`;
-      iframe.allow =
-        "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
-      iframe.loading = "lazy";
-      iframe.title = "Trouble, Cage The Elephant";
-      slot.appendChild(iframe);
-    }
+    if (!slot || !match) return;
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://open.spotify.com/embed/${match[1]}/${match[2]}?utm_source=generator&theme=0`;
+    iframe.allow =
+      "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    iframe.loading = "lazy";
+    iframe.title = titulo;
+    slot.appendChild(iframe);
   }
 
   function setupAviso() {
